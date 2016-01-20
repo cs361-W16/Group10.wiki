@@ -11,4 +11,4 @@ Paul:
 As a user I want to be able to keep score so that I can keep track of how well I am doing.
 
 Natasha:
-I want to be able to shuffle cards so that I can play card games.
+As a user, I want to be able to shuffle cards, so that I can play card games.
