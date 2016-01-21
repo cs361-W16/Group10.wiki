@@ -4,7 +4,13 @@ Cody: As a user I want a deck of cards so that I can play card games.
 
 Nawaf: As a user I want to be able to deal cards so that I can deal to the player. (Original was draw a card so that I can have cards to deal to the player)
 
-Charles: As a user I want to check if cards are of the same suit so that I can remove all but the highest.
+Charles: **As a user I want to check if cards are of the same suit so that I can remove all but the highest.**
+**Independent:** This function will only be interacting with the tail end of each column, thus all this function will interact with is the class of columns and the objects therein.  
+**Negotiable:** hypothetically, this function could be easily edited to fit any card game that has a solitar-esque style of play. meaning that it relies on matching cards at the tail of a set of columns.\
+**Valuable:** this is valuable because it is the way the user will progress in the game. without finding and deleting matches, this would be less of a game and more of a simulation of four random columns of cards.
+**Estimable:** This should be reasonably straightforward. we can work with manipulating a pair of list in a way similar to a pathing algorithm.
+**Small:** This feature should be able to rely on one function and one or two dynamically created lists.
+Testable: Testing should be reasonably straightforward. all we need to do is give the function a few board layouts and check that there are no remaining matches in the bottom on the columns. we could also insure that the function deleted the expected amount of cards once it has run it's course.\
 
 Paul: As a user I want to be able to keep score so that I can keep track of how well I am doing.
 
@@ -21,5 +27,3 @@ This can all be done in one function and in a relatively small amount of code if
 As mentioned above, this story should be able to fit into one function.
 **Testable**
 Testing would be fairly simple. The original array of cards, or deck, would just have to be compared against the shuffled deck. There would have to be a difference between the two, but the number of cards (the number of ranks and the number of suits) should stay the same.
-
-
