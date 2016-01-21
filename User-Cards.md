@@ -5,7 +5,11 @@ As a user I want a deck of cards so that I can play card games.
 As a user I want to be able to deal cards so that I can deal to the player. (Original was draw a card so that I can have cards to deal to the player)
 
 **Charles:**
-As a user I want to check if cards are of the same suit so that I can remove all but the highest.
+Card: As a user I want to check if cards are of the same suit so that I can remove all but the highest.
+
+Conversation: At most we will have to check four cards at a time; one for each column. once we find cards with a matching suit we need to delete all cards except the one with the highest value. Each time we delete cards, we will most likely be "unearthing" new cards from underneath the deleted cards. Because of this, we will need to make sure we continue checking for matches until no more after a round of deletions is made. 
+
+Confirmation: test by checking the cards left over once the matching/deleting cycle has completed. if everything went well, there should be no matching suits of any kind.
 
 **Paul:**
 Card: As a user I want to be able to keep score so that I can keep track of how well I am doing.
