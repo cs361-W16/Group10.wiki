@@ -5,6 +5,7 @@ Cody: As a user I want a deck of cards so that I can play card games.
 Nawaf: As a user I want to be able to deal cards so that I can deal to the player. (Original was draw a card so that I can have cards to deal to the player)
 
 Charles: **As a user I want to check if cards are of the same suit so that I can remove all but the highest.**
+
 **Independent:** This function will only be interacting with the tail end of each column, thus all this function will interact with is the class of columns and the objects therein.  
 **Negotiable:** hypothetically, this function could be easily edited to fit any card game that has a solitar-esque style of play. meaning that it relies on matching cards at the tail of a set of columns.\
 **Valuable:** this is valuable because it is the way the user will progress in the game. without finding and deleting matches, this would be less of a game and more of a simulation of four random columns of cards.
