@@ -13,7 +13,14 @@ Charles: **As a user I want to check if cards are of the same suit so that I can
 **Small:** This feature should be able to rely on one function and one or two dynamically created lists.
 Testable: Testing should be reasonably straightforward. all we need to do is give the function a few board layouts and check that there are no remaining matches in the bottom on the columns. we could also insure that the function deleted the expected amount of cards once it has run it's course.\
 
-Paul: As a user I want to be able to keep score so that I can keep track of how well I am doing.
+Paul:  **As a user I want to be able to keep score so that I can keep track of how well I am doing.**
+
+**Independent:** The score only needs to increment when it is called. It does have to be called by the remove function though.
+**Negotiable:** This score class can be used in any game with an incrementing score. All the score does is increment by one, so it is easy to implement at any time.
+**Valuable:** The value of having a score is so that you know how well you did if you won the game. Without the game the score is still playable, but now people can compete for high scores.
+**Estimable:** This feature is small and independent, so it shouldn't take long to implement. 
+**Small:** This feature should only have a few functions. Just an initialization function and an addition function to add to the score.
+**Testable:** This feature is very easy to test, if calling the addScore function increments the score by 1, then the feature works.
 
 **Natasha: As a user, I want to be able to shuffle cards, so that I can play card games.**
 **Independent**
