@@ -14,10 +14,14 @@ Confirmation: test by checking the cards left over once the matching/deleting cy
 **Paul:**
 Card: As a user I want to be able to keep score so that I can keep track of how well I am doing.
 
-Conversation: The score has to equal the amount of cards removed from the board by the end of the game. Everytime a card is removed from the grid and no longer in play, the score counter is incremented by 1.
+Conversation: The score has to equal the amount of cards removed from the board by the end of the game. Every time a card is removed from the grid and no longer in play, the score counter is incremented by 1.
 
 Confirmation: Test by checking if score has been incremented by 1 when a card has been removed from the grid.
 
 
 **Natasha:**
-As a user, I want to be able to shuffle cards, so that I can play card games.
+Card: As a user, I want to be able to shuffle cards, so that I can play card games.
+
+Conversation: I want to have 52 cards. This would be deck consisting of Ace through King, with suits of diamonds, spades, clubs, and hearts. This should stay the same, just the order of the cards themselves should change in the deck.
+
+Confirmation: Test by checking to make sure that the number of cards and the contents of each card can still match up with the original. The order of the cards is the only thing that should change.
