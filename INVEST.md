@@ -1,8 +1,14 @@
 **INVEST**
 
 Cody: As a user I want a deck of cards so that I can play card games.
+**Independent**
+**Negotiable:**
+**Valuable:**
 
 Nawaf: As a user I want to be able to deal cards so that I can deal to the player. (Original was draw a card so that I can have cards to deal to the player)
+**Independent**
+**Negotiable:**
+**Valuable:**
 
 Charles: **As a user I want to check if cards are of the same suit so that I can remove all but the highest.**
 
