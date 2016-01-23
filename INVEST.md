@@ -1,9 +1,12 @@
 **INVEST**
 
 Cody: As a user I want a deck of cards so that I can play card games.
-**Independent**
-**Negotiable:**
-**Valuable:**
+**Independent** The deck does not rely on any other aspect of the program.
+**Negotiable:** The implementation of the deck is flexible, but the deck is integral to the program.
+**Valuable:** The deck is certainly valuable to the user and can be reused outside of the program.
+**Estimable:** The requirements for a deck are not large. A simple draw function that returns a card out of the deck is not a huge deal.
+**Small:** The codebase required to make a simple deck is not large.
+**Testable:** It is very easy to test if the deck is working, because you interact with the object in a very straightforward manner.
 
 **Nawaf**: As a user I want to be able to deal cards so that I can deal to the player. (Original was draw a card so that I can have cards to deal to the player)
 
