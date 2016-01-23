@@ -1,6 +1,6 @@
 **INVEST**
 
-Cody: As a user I want a deck of cards so that I can play card games.
+**Cody:** As a user I want a deck of cards so that I can play card games.
 **Independent** The deck does not rely on any other aspect of the program.
 **Negotiable:** The implementation of the deck is flexible, but the deck is integral to the program.
 **Valuable:** The deck is certainly valuable to the user and can be reused outside of the program.
