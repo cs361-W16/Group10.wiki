@@ -1,6 +1,10 @@
 **Cody:**
 As a user I want a deck of cards so that I can play card games.
 
+Conversation: In order to even play the game the user needs to have access to some sort of deck. This does not need to be super complex. It would need a couple of classes because Java does not have structs. This shouldn't be too terrible to implement.
+
+Confirmation: A working class that has a function that returns a Card object with information about the card's face and suit. This should be a full deck of cards that are all different with the four suits and for each suit it would have 13 cards.
+
 **Nawaf:**
 As a user I want to be able to deal cards so that the user can continue play. (Original was draw a card so that I can have cards to deal to the player)
 
