@@ -7,11 +7,11 @@ Cody: As a user I want a deck of cards so that I can play card games.
 
 **Nawaf**: As a user I want to be able to deal cards so that I can deal to the player. (Original was draw a card so that I can have cards to deal to the player)
 
-**Independent:** My function is generally independent.I interact with the view to populate the page with new cards overtime the user click on the dealing button. But I need to use some of the functionality that my teammates made./
-**Negotiable:** This functionality is definitely reusable because it's fairly general to send post or get request./
-**Valuable:** It's definitely  a valuable functionality to have. Without the dealing functionality the game will not be possible to be played./
-**Estimable:** This functionality can be estimable but it's hard to get an accurate time for it. Because, sending information from the view to the model can be little complicated./
-**Small:** This future is small and valuable in the same time. It can fit in a 3*5 inch card. It's rely on other teammate./
+**Independent:** My function is generally independent.I interact with the view to populate the page with new cards overtime the user click on the dealing button. But I need to use some of the functionality that my teammates made.
+**Negotiable:** This functionality is definitely reusable because it's fairly general to send post or get request.
+**Valuable:** It's definitely  a valuable functionality to have. Without the dealing functionality the game will not be possible to be played.
+**Estimable:** This functionality can be estimable but it's hard to get an accurate time for it. Because, sending information from the view to the model can be little complicated.
+**Small:** This future is small and valuable in the same time. It can fit in a 3*5 inch card. It's rely on other teammate.
 **Testable:** This future can be tested by clicking on the deal button and the web page should have new cards populated on the once before. We should be able to use it until the cards finish.
 
 Charles: **As a user I want to check if cards are of the same suit so that I can remove all but the highest.**
