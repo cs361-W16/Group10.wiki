@@ -2,6 +2,8 @@
 The framework that we are creating is meant for tablets, in the landscape position.  
 
 **Layout:**    
-
+![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_172840.jpg)
+![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_172849.jpg)
+![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_172857.jpg)
 
 **User:**  
