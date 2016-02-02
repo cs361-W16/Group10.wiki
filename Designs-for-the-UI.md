@@ -7,8 +7,11 @@
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_163403.jpg)
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_163408.jpg)
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_165317.jpg)
+------------------------------------------------------------------------
+**Our Final Design** 
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_172840.jpg)
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_172849.jpg)
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_172857.jpg)
+------------------------------------------------------------------------
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160202_115448.jpg)
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160202_115456.jpg)
