@@ -1,3 +1,4 @@
+Note: The ones with blue stars are the ones we used to create our final draft.
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_163227.jpg)
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_163235.jpg)
 ![](http://web.engr.oregonstate.edu/~hollidac/cs361/20160201_163249.jpg)
